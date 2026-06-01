@@ -1,0 +1,7 @@
+{
+  "name": "orca445-dockerfile-case",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "root"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "orca445-monorepo-service",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "remoteUser": "root"
+}
